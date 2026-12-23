@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/item_transaction.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/dialog_edit_rates.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_edit_rates.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/dialog_wifi_manager.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_wifi_manager.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/item_app_admin.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/item_app_admin.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/activity_lock_screen.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/activity_lock_screen.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/layout_floating_timer.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/layout_floating_timer.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/dialog_link_gmail_entry.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_link_gmail_entry.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/dialog_change_pin.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_change_pin.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/dialog_confirmation.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_confirmation.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/item_rate_edit.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/item_rate_edit.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/dialog_verify_gmail_code.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_verify_gmail_code.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/dialog_maintenance_timer.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_maintenance_timer.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/dialog_no_internet.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_no_internet.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/item_app.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/item_app.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/activity_launcher.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/activity_launcher.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/activity_admin.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/activity_admin.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/activity_portal.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/activity_portal.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/dialog_admin_pin.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_admin_pin.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-mergeDebugResources-39:/layout/item_wifi_network.xml",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/item_wifi_network.xml"
+    }
+]

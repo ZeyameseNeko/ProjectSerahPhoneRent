@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amber_300">#4FC3F7</color>
+    <color name="amber_400">#0277BD</color>
+    <color name="amber_500">#01579B</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_card_border">#ECEFF1</color>
+    <color name="bg_dark">#FFFFFF</color>
+    <color name="bg_elevated">#F8F9FA</color>
+    <color name="brand_accent">#00BCD4</color>
+    <color name="brand_primary">#0288D1</color>
+    <color name="brand_secondary">#26C6DA</color>
+    <color name="colorAccent">#00BCD4</color>
+    <color name="colorPrimary">#0288D1</color>
+    <color name="colorPrimaryDark">#01579B</color>
+    <color name="green_400">#43A047</color>
+    <color name="green_500">#2E7D32</color>
+    <color name="red_400">#E53935</color>
+    <color name="text_primary">#263238</color>
+    <color name="text_secondary">#455A64</color>
+    <color name="text_tertiary">#607D8B</color>
+    <string name="app_name">IAN CP RENT</string>
+    <style name="AppTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/amber_400</item>
+        <item name="colorPrimaryDark">@color/bg_dark</item>
+        <item name="colorAccent">@color/amber_400</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

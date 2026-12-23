@@ -1,0 +1,186 @@
+[
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/mipmap-xxxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/mipmap-xxxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/mipmap-xxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/drawable_bg_slot_opening.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/drawable/bg_slot_opening.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_item_app.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/item_app.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_dialog_maintenance_timer.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_maintenance_timer.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/drawable_bg_btn_amber.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/drawable/bg_btn_amber.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_item_rate_edit.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/item_rate_edit.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/mipmap-mdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_activity_launcher.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/activity_launcher.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_dialog_change_pin.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_change_pin.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_item_transaction.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/drawable_bg_floating_timer_yellow.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/drawable/bg_floating_timer_yellow.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/drawable_ic_coin.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/drawable/ic_coin.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_activity_admin.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/activity_admin.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/drawable_bg_app_item.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/drawable/bg_app_item.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/drawable_bg_floating_timer.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/drawable/bg_floating_timer.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/drawable_bg_card_dark.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/drawable/bg_card_dark.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/drawable_ic_home.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_dialog_link_gmail_entry.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_link_gmail_entry.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/drawable_bg_btn_white_curvy.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/drawable/bg_btn_white_curvy.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/mipmap-hdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_dialog_confirmation.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_confirmation.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/xml_device_admin_policies.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/xml/device_admin_policies.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/mipmap-xhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_dialog_admin_pin.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_admin_pin.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_item_app_admin.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/item_app_admin.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_dialog_edit_rates.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_edit_rates.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/mipmap-xhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_dialog_verify_gmail_code.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_verify_gmail_code.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/drawable_bg_btn_danger.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/drawable/bg_btn_danger.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_dialog_wifi_manager.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_wifi_manager.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/drawable_bg_floating_timer_red.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/drawable/bg_floating_timer_red.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/drawable_bg_rate_chip.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/drawable/bg_rate_chip.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/mipmap-xxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/mipmap-mdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_item_wifi_network.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/item_wifi_network.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/drawable_ic_gear.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/drawable/ic_gear.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_activity_portal.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/activity_portal.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_activity_lock_screen.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/activity_lock_screen.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_dialog_no_internet.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/dialog_no_internet.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/layout_layout_floating_timer.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/layout/layout_floating_timer.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/drawable_bg_btn_outline.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/drawable/bg_btn_outline.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/xml_network_security_config.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.projectserahpisorent.launcher.app-merged_res-40:/drawable_bg_input.xml.flat",
+        "source": "com.projectserahpisorent.launcher.app-main-42:/drawable/bg_input.xml"
+    }
+]

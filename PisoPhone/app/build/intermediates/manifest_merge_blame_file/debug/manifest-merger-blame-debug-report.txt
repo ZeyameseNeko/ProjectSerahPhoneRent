@@ -1,0 +1,355 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.projectserahpisorent.launcher"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+13-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:7:5-76
+13-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:7:22-73
+14    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+14-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:8:5-76
+14-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:8:22-73
+15    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+15-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:9:5-79
+15-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:9:22-76
+16    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+16-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:10:5-81
+16-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:10:22-78
+17    <uses-permission android:name="android.permission.WAKE_LOCK" />
+17-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:11:5-68
+17-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:11:22-65
+18    <uses-permission android:name="android.permission.DISABLE_KEYGUARD" />
+18-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:12:5-75
+18-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:12:22-72
+19    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+19-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:13:5-81
+19-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:13:22-78
+20    <uses-permission android:name="android.permission.MANAGE_DEVICE_ADMINS" />
+20-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:14:5-79
+20-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:14:22-76
+21    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+21-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:15:5-77
+21-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:15:22-74
+22    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+22-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:16:5-78
+22-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:16:22-75
+23    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+23-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:17:5-19:47
+23-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:17:22-75
+24    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+24-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:20:5-77
+24-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:20:22-74
+25    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+25-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:21:5-89
+25-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:21:22-86
+26    <uses-permission android:name="android.permission.EXPAND_STATUS_BAR" />
+26-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:22:5-76
+26-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:22:22-73
+27    <uses-permission android:name="android.permission.REORDER_TASKS" />
+27-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:23:5-72
+27-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:23:22-69
+28
+29    <permission
+29-->[androidx.core:core:1.12.0] C:\Users\yoshm\.gradle\caches\transforms-3\808f25e33273cf777e1c687f415f5885\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+30        android:name="com.projectserahpisorent.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+30-->[androidx.core:core:1.12.0] C:\Users\yoshm\.gradle\caches\transforms-3\808f25e33273cf777e1c687f415f5885\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+31        android:protectionLevel="signature" />
+31-->[androidx.core:core:1.12.0] C:\Users\yoshm\.gradle\caches\transforms-3\808f25e33273cf777e1c687f415f5885\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+32
+33    <uses-permission android:name="com.projectserahpisorent.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+33-->[androidx.core:core:1.12.0] C:\Users\yoshm\.gradle\caches\transforms-3\808f25e33273cf777e1c687f415f5885\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+33-->[androidx.core:core:1.12.0] C:\Users\yoshm\.gradle\caches\transforms-3\808f25e33273cf777e1c687f415f5885\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+34
+35    <application
+35-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:25:5-132:19
+36        android:allowBackup="false"
+36-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:29:9-36
+37        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+37-->[androidx.core:core:1.12.0] C:\Users\yoshm\.gradle\caches\transforms-3\808f25e33273cf777e1c687f415f5885\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+38        android:debuggable="true"
+39        android:extractNativeLibs="false"
+40        android:icon="@mipmap/ic_launcher"
+40-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:30:9-43
+41        android:label="@string/app_name"
+41-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:31:9-41
+42        android:networkSecurityConfig="@xml/network_security_config"
+42-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:28:9-69
+43        android:roundIcon="@mipmap/ic_launcher_round"
+43-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:32:9-54
+44        android:supportsRtl="true"
+44-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:34:9-35
+45        android:testOnly="true"
+45-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:26:9-32
+46        android:theme="@style/AppTheme"
+46-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:33:9-40
+47        android:usesCleartextTraffic="true" >
+47-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:27:9-44
+48
+49        <!-- Lock screen / home launcher -->
+50        <activity
+50-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:37:9-44:39
+51            android:name="com.projectserahpisorent.launcher.activities.LockScreenActivity"
+51-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:38:13-58
+52            android:excludeFromRecents="true"
+52-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:43:13-46
+53            android:exported="false"
+53-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:39:13-37
+54            android:launchMode="singleTop"
+54-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:40:13-43
+55            android:screenOrientation="portrait"
+55-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:41:13-49
+56            android:showOnLockScreen="true"
+56-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:42:13-44
+57            android:taskAffinity="" />
+57-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:44:13-36
+58
+59        <!-- Customer app grid -->
+60        <activity
+60-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:47:9-60:20
+61            android:name="com.projectserahpisorent.launcher.activities.LauncherActivity"
+61-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:48:13-56
+62            android:excludeFromRecents="true"
+62-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:53:13-46
+63            android:exported="true"
+63-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:49:13-36
+64            android:launchMode="singleTop"
+64-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:50:13-43
+65            android:screenOrientation="portrait"
+65-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:51:13-49
+66            android:showOnLockScreen="true" >
+66-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:52:13-44
+67            <intent-filter android:priority="999" >
+67-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:54:13-59:29
+67-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:54:28-50
+68                <action android:name="android.intent.action.MAIN" />
+68-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:55:17-69
+68-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:55:25-66
+69
+70                <category android:name="android.intent.category.HOME" />
+70-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:56:17-73
+70-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:56:27-70
+71                <category android:name="android.intent.category.DEFAULT" />
+71-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:57:17-76
+71-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:57:27-73
+72                <category android:name="android.intent.category.LAUNCHER" />
+72-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:58:17-77
+72-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:58:27-74
+73            </intent-filter>
+74        </activity>
+75
+76        <!-- Admin panel -->
+77        <activity
+77-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:63:9-67:37
+78            android:name="com.projectserahpisorent.launcher.activities.AdminActivity"
+78-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:64:13-53
+79            android:exported="false"
+79-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:65:13-37
+80            android:label="Admin"
+80-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:67:13-34
+81            android:screenOrientation="portrait" />
+81-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:66:13-49
+82
+83        <!-- Piso Portal -->
+84        <activity
+84-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:70:9-74:47
+85            android:name="com.projectserahpisorent.launcher.activities.PortalActivity"
+85-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:71:13-54
+86            android:exported="false"
+86-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:72:13-37
+87            android:screenOrientation="portrait"
+87-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:73:13-49
+88            android:theme="@style/AppTheme" />
+88-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:74:13-44
+89
+90        <!-- Router service -->
+91        <service
+91-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:77:9-79:40
+92            android:name="com.projectserahpisorent.launcher.services.RouterService"
+92-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:78:13-51
+93            android:exported="false" />
+93-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:79:13-37
+94
+95        <!-- Floating timer overlay -->
+96        <service
+96-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:82:9-85:58
+97            android:name="com.projectserahpisorent.launcher.services.FloatingTimerService"
+97-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:83:13-58
+98            android:exported="false"
+98-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:84:13-37
+99            android:foregroundServiceType="specialUse" />
+99-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:85:13-55
+100
+101        <!-- Status bar blocker overlay -->
+102        <service
+102-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:88:9-90:40
+103            android:name="com.projectserahpisorent.launcher.services.StatusBarBlockerService"
+103-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:89:13-61
+104            android:exported="false" />
+104-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:90:13-37
+105
+106        <!-- Boot Receiver -->
+107        <receiver
+107-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:93:9-102:20
+108            android:name="com.projectserahpisorent.launcher.receivers.BootReceiver"
+108-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:94:13-51
+109            android:enabled="true"
+109-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:95:13-35
+110            android:exported="true" >
+110-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:96:13-36
+111            <intent-filter android:priority="999" >
+111-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:97:13-101:29
+111-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:97:28-50
+112                <action android:name="android.intent.action.BOOT_COMPLETED" />
+112-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:98:17-79
+112-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:98:25-76
+113                <action android:name="android.intent.action.REBOOT" />
+113-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:99:17-71
+113-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:99:25-68
+114                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+114-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:100:17-82
+114-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:100:25-79
+115            </intent-filter>
+116        </receiver>
+117
+118        <!-- Device Admin for WiFi lockdown -->
+119        <receiver
+119-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:105:9-115:20
+120            android:name="com.projectserahpisorent.launcher.utils.PisoDeviceAdmin"
+120-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:106:13-50
+121            android:exported="true"
+121-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:107:13-36
+122            android:permission="android.permission.BIND_DEVICE_ADMIN" >
+122-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:108:13-70
+123            <meta-data
+123-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:109:13-111:65
+124                android:name="android.app.device_admin"
+124-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:110:17-56
+125                android:resource="@xml/device_admin_policies" />
+125-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:111:17-62
+126
+127            <intent-filter>
+127-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:112:13-114:29
+128                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+128-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:113:17-82
+128-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:113:25-79
+129            </intent-filter>
+130        </receiver>
+131
+132        <!-- Admin Receiver for Device Owner / Kiosk Mode -->
+133        <receiver
+133-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:118:9-130:20
+134            android:name="com.projectserahpisorent.launcher.receivers.AdminReceiver"
+134-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:119:13-52
+135            android:exported="true"
+135-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:120:13-36
+136            android:permission="android.permission.BIND_DEVICE_ADMIN" >
+136-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:121:13-70
+137            <meta-data
+137-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:109:13-111:65
+138                android:name="android.app.device_admin"
+138-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:110:17-56
+139                android:resource="@xml/device_admin_policies" />
+139-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:111:17-62
+140
+141            <intent-filter>
+141-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:125:13-129:29
+142                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+142-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:113:17-82
+142-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:113:25-79
+143                <action android:name="android.app.action.LOCK_TASK_ENTERING" />
+143-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:127:17-80
+143-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:127:25-77
+144                <action android:name="android.app.action.LOCK_TASK_EXITING" />
+144-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:128:17-79
+144-->C:\Users\yoshm\Downloads\PisoPhone_v2\PisoPhone\app\src\main\AndroidManifest.xml:128:25-76
+145            </intent-filter>
+146        </receiver>
+147
+148        <provider
+148-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yoshm\.gradle\caches\transforms-3\8262367a11bda1b4b9cedc24dd567015\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+149            android:name="androidx.startup.InitializationProvider"
+149-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yoshm\.gradle\caches\transforms-3\8262367a11bda1b4b9cedc24dd567015\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+150            android:authorities="com.projectserahpisorent.launcher.androidx-startup"
+150-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yoshm\.gradle\caches\transforms-3\8262367a11bda1b4b9cedc24dd567015\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+151            android:exported="false" >
+151-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yoshm\.gradle\caches\transforms-3\8262367a11bda1b4b9cedc24dd567015\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+152            <meta-data
+152-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yoshm\.gradle\caches\transforms-3\8262367a11bda1b4b9cedc24dd567015\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+153                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+153-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yoshm\.gradle\caches\transforms-3\8262367a11bda1b4b9cedc24dd567015\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+154                android:value="androidx.startup" />
+154-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yoshm\.gradle\caches\transforms-3\8262367a11bda1b4b9cedc24dd567015\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+155            <meta-data
+155-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\yoshm\.gradle\caches\transforms-3\26f82cc556b85edf093ffa444eb9b396\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+156                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+156-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\yoshm\.gradle\caches\transforms-3\26f82cc556b85edf093ffa444eb9b396\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+157                android:value="androidx.startup" />
+157-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\yoshm\.gradle\caches\transforms-3\26f82cc556b85edf093ffa444eb9b396\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+158            <meta-data
+158-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+159                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+159-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+160                android:value="androidx.startup" />
+160-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+161        </provider>
+162
+163        <service
+163-->[androidx.room:room-runtime:2.6.1] C:\Users\yoshm\.gradle\caches\transforms-3\d4b871677f7ca84824579a1962dd46ad\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+164            android:name="androidx.room.MultiInstanceInvalidationService"
+164-->[androidx.room:room-runtime:2.6.1] C:\Users\yoshm\.gradle\caches\transforms-3\d4b871677f7ca84824579a1962dd46ad\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+165            android:directBootAware="true"
+165-->[androidx.room:room-runtime:2.6.1] C:\Users\yoshm\.gradle\caches\transforms-3\d4b871677f7ca84824579a1962dd46ad\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+166            android:exported="false" />
+166-->[androidx.room:room-runtime:2.6.1] C:\Users\yoshm\.gradle\caches\transforms-3\d4b871677f7ca84824579a1962dd46ad\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+167
+168        <receiver
+168-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+169            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+169-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+170            android:directBootAware="false"
+170-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+171            android:enabled="true"
+171-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+172            android:exported="true"
+172-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+173            android:permission="android.permission.DUMP" >
+173-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+174            <intent-filter>
+174-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+175                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+175-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+175-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+176            </intent-filter>
+177            <intent-filter>
+177-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+178                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+178-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+178-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+179            </intent-filter>
+180            <intent-filter>
+180-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+181                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+181-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+181-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+182            </intent-filter>
+183            <intent-filter>
+183-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+184                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+184-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+184-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yoshm\.gradle\caches\transforms-3\20fdc5f449a51857d21c008767a0c843\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+185            </intent-filter>
+186        </receiver>
+187    </application>
+188
+189</manifest>

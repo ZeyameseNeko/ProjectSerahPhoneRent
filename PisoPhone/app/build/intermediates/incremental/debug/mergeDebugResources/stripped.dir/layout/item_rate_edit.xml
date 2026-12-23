@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingVertical="8dp">
+
+    <EditText
+        android:id="@+id/et_rate_peso"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_input"
+        android:paddingHorizontal="12dp"
+        android:hint="₱"
+        android:inputType="number"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=" = "
+        android:textColor="@color/text_tertiary"
+        android:textSize="16sp"
+        android:paddingHorizontal="8dp" />
+
+    <EditText
+        android:id="@+id/et_rate_mins"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_input"
+        android:paddingHorizontal="12dp"
+        android:hint="min"
+        android:inputType="number"
+        android:textColor="@color/brand_primary"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=" min"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp"
+        android:paddingStart="8dp" />
+
+</LinearLayout>

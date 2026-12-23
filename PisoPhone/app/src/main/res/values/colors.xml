@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Main background and cards -->
+    <color name="bg_dark">#FFFFFF</color> <!-- Pure white background -->
+    <color name="bg_card">#FFFFFF</color> <!-- Pure white cards -->
+    <color name="bg_elevated">#F8F9FA</color>
+    <color name="bg_card_border">#ECEFF1</color>
+
+    <!-- Primary Brand Colors (Blue/Cyan) -->
+    <color name="brand_primary">#0288D1</color>
+    <color name="brand_secondary">#26C6DA</color>
+    <color name="brand_accent">#00BCD4</color>
+
+    <!-- Status Colors -->
+    <color name="green_400">#43A047</color>
+    <color name="green_500">#2E7D32</color>
+    <color name="red_400">#E53935</color>
+    <color name="amber_400">#0277BD</color> <!-- Replaced amber with deep blue for logic consistency -->
+    <color name="amber_500">#01579B</color>
+    <color name="amber_300">#4FC3F7</color>
+
+    <!-- Text colors for light mode -->
+    <color name="text_primary">#263238</color> <!-- Dark Slate Gray -->
+    <color name="text_secondary">#455A64</color>
+    <color name="text_tertiary">#607D8B</color>
+
+    <!-- Legacy / Theme compat -->
+    <color name="colorPrimary">#0288D1</color>
+    <color name="colorPrimaryDark">#01579B</color>
+    <color name="colorAccent">#00BCD4</color>
+</resources>
